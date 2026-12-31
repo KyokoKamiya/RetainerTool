@@ -51,9 +51,11 @@ As soon as the bell is open, one after the other:
 
 4. It looks for listings of yours that are undercut and picks them for a new price. If you take that mark away, it stays away.
 
-It never sells or changes anything by itself. **Whatever you click comes first:** the plugin finishes the item it's looking at, does what you asked, then goes on. Several things wait in line: the button "waiting" next to the progress bar shows them, and there you can take one out.
+It never sells anything or changes a price by itself. There's only one thing it moves: if you've marked something for sale that lies with a retainer whose 20 sale places are taken, it brings it to your inventory once you're at "Set prices", so that another retainer can look up its price and sell it. That needs a free slot in your inventory.
 
-If all sale places of all retainers are taken, the game can't show prices for new items. Then go by the Universalis prices, or type one.
+**Whatever you click comes first:** the plugin finishes the item it's looking at, does what you asked, then goes on. Several things wait in line: the button "waiting" next to the progress bar shows them, and there you can take one out.
+
+If the sale places of all retainers are taken, the game can't show prices for new items. Then go by the Universalis prices, or type one.
 
 ## Marking items
 
