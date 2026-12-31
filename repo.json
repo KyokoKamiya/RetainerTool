@@ -1,0 +1,25 @@
+[
+  {
+    "Author": "KyokoKamiya",
+    "Name": "Retainer Seller",
+    "InternalName": "RetainerSeller",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "Opens at the summoning bell and shows what every retainer sells and stores, what is listed twice, and what your items are worth.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "One window for selling with all your retainers.",
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/KyokoKamiya/RetainerTool",
+    "Changelog": "First public version.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798732368,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/KyokoKamiya/RetainerTool/main/download/RetainerSeller-0.2.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/KyokoKamiya/RetainerTool/main/download/RetainerSeller-0.2.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/KyokoKamiya/RetainerTool/main/download/RetainerSeller-0.2.0.0.zip"
+  }
+]
